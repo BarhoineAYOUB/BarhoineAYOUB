@@ -49,9 +49,9 @@ Built the official institutional platform for donation management, event booking
 
 | Project | Stack | Links |
 |---|---|---|
+| **Clavis Fitness** — Fitness & nutrition app: AI meal scanner, 3D muscle explorer, gym partners | Flutter · Spring Boot · Python · PostgreSQL | [🌐 Web](https://clavis-fitness.vercel.app) |
 | **TripNest** — Cross-platform travel booking system | Spring Boot · PostgreSQL · React · Flutter | [🌐 Web](https://trip-nest-frontend-rho.vercel.app) · [📱 Mobile](https://tripnest-mobile.web.app) |
-| **AI Fitness & Nutrition Coach** — Smart meal scanner + workout plans | Flutter · Spring Boot · Python · PostgreSQL | IN PROGRESS |
-| **Municipal Library System** — Document management + loan automation | Spring Boot · PostgreSQL · Thymeleaf · TailwindCSS | - |
+| **SoukConnect** — Marketplace assistant that answers with its sources *(team project)* | Next.js · FastAPI · RAG · Gemini | - |
 
 ---
 
