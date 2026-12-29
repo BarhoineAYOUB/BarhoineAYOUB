@@ -22,7 +22,7 @@ This year I integrated **LLM APIs (Gemini)** into a production platform that cut
 
 - 🎓 3rd-year Engineering Cycle @ FST Settat (CPGE graduate — PCSI/PSI)
 - ☕ **Oracle Certified Professional: Java SE 17 Developer** *(Feb 2026)*
-- 🌐 Core focus: **Full-Stack Development** (Java/Spring Boot · React · TypeScript)
+- 🌐 Core focus: **Full-Stack Development** (Java/Spring Boot · React · JavaScript)
 - 🤖 Working with **LLMs, prompt engineering, and AI automation** in production
 - 📱 Shipped a live cross-platform travel platform — **web + iOS + Android**
 - 🔍 Actively seeking a **PFE internship** (end-of-study)
@@ -51,7 +51,7 @@ Built the official institutional platform for donation management, event booking
 |---|---|---|
 | **Clavis Fitness** — Fitness & nutrition app: AI meal scanner, 3D muscle explorer, gym partners | Flutter · Spring Boot · Python · PostgreSQL | [🌐 Web](https://clavis-fitness.vercel.app) |
 | **TripNest** — Cross-platform travel booking system | Spring Boot · PostgreSQL · React · Flutter | [🌐 Web](https://trip-nest-frontend-rho.vercel.app) · [📱 Mobile](https://tripnest-mobile.web.app) |
-| **SoukConnect** — Marketplace assistant that answers with its sources *(team project)* | Next.js · FastAPI · RAG · Gemini | - |
+| **SoukConnect** — Marketplace assistant that answers with its sources | Python · FastAPI · RAG · Gemini | - |
 
 ---
 
@@ -61,30 +61,39 @@ Built the official institutional platform for donation management, event booking
 
 ![Java](https://img.shields.io/badge/Java_SE_17-Certified-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square)
 
 **Frontend & Web**
 
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
 
 **AI & Automation**
 
 ![LLM](https://img.shields.io/badge/LLM_APIs-Gemini-8B5CF6?style=flat-square&logo=google&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-AI-F59E0B?style=flat-square)
-![HTML5 Canvas](https://img.shields.io/badge/HTML5_Canvas-E34F26?style=flat-square&logo=html5&logoColor=white)
 
 **Databases & Tools**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 ---
 
