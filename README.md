@@ -8,6 +8,7 @@
 [![Oracle Certified](https://img.shields.io/badge/Oracle_Certified-Java_SE_17_Professional-FF0000?style=for-the-badge&logo=oracle&logoColor=white)](https://catalog-education.oracle.com/ords/certview/sharebadge?id=1E604D8FD8FA7F61B9969F6160FA616BEC65E3BDCAECBDE39684278110C0619F)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ayoub_Barhoine-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayoub-barhoine-860144335/)
 [![Email](https://img.shields.io/badge/Email-berh1ayoub%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:berh1ayoub@gmail.com)
+[![Clavis Fitness](https://img.shields.io/badge/Clavis_Fitness-Live_Demo-DC2626?style=for-the-badge&logo=vercel&logoColor=white)](https://clavis-fitness.vercel.app)
 [![TripNest](https://img.shields.io/badge/TripNest-Live_Demo-22C55E?style=for-the-badge&logo=vercel&logoColor=white)](https://trip-nest-frontend-rho.vercel.app)
 
 </div>
@@ -16,16 +17,17 @@
 
 ## About Me
 
-I'm not just learning to code — I'm designing and shipping systems. From Spring Boot APIs to React frontends to Flutter mobile apps, I build complete products end-to-end.
+**I build complete products, from the database to the phone in your hand.** I'm a final-year computer engineering student at FST Settat, with three internships behind me, looking for a 6-month PFE internship in full-stack development.
 
-This year I integrated **LLM APIs (Gemini)** into a production platform that cut marketing asset creation time by **90%**. That's the kind of engineer I am: I find the leverage point and build around it.
+My latest build, **[Clavis Fitness](https://clavis-fitness.vercel.app)**, is a fitness and nutrition app with an AI meal scanner, a 3D muscle explorer and gym partner matching, in English, French and Arabic. A Flutter app backed by Java (Spring Boot) and Python (FastAPI) services, deployed and live.
 
-- 🎓 3rd-year Engineering Cycle @ FST Settat (CPGE graduate — PCSI/PSI)
-- ☕ **Oracle Certified Professional: Java SE 17 Developer** *(Feb 2026)*
-- 🌐 Core focus: **Full-Stack Development** (Java/Spring Boot · React · JavaScript)
-- 🤖 Working with **LLMs, prompt engineering, and AI automation** in production
-- 📱 Shipped a live cross-platform travel platform — **web + iOS + Android**
-- 🔍 Actively seeking a **PFE internship** (end-of-study)
+At Maamora, I co-built a content platform powered by the Gemini API that cut visual and caption creation time by **90%**.
+
+- 🚀 **What I bring:** Java/Spring Boot, React and Flutter, from API to interface
+- ☕ **Certified:** Oracle Certified Professional, Java SE 17 Developer *(Feb 2026)*
+- 🧱 **How I work:** Clean Architecture, SOLID, validated inputs and tested APIs
+- 🎓 **Background:** CPGE graduate (PCSI/PSI), then the engineering cycle
+- 🔍 **Looking for:** a PFE internship in 2027
 
 ---
 
